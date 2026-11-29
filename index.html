@@ -1,48 +1,65 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160e15">
 <title>Our Little Chaos ❤️</title>
 <style>
+:root{--bg:#100d12;--panel:#211720;--pink:#f18aaa;--light:#ffd8e5;--muted:#cbbac2;--line:#553044}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#100d12;color:#f8edf2;font-family:Georgia,serif}
-:root{--pink:#f18aaa;--muted:#bcaab3}
-nav{position:sticky;top:0;background:#100d12ed;padding:16px;text-align:center;z-index:5;border-bottom:1px solid #382633}
-nav a{color:#f4c1d1;text-decoration:none;margin:0 10px;font:12px Arial;letter-spacing:1px}
-.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;background:radial-gradient(ellipse at center,#51233b 0%,#21121e 48%,#100d12 78%)}
-.heart{font-size:42px}
-h1{font-size:clamp(42px,9vw,86px);margin:15px 0;color:#ffd8e5}
+body{margin:0;background:var(--bg);color:#f8edf2;font-family:Georgia,serif}
+nav{position:sticky;top:0;z-index:10;background:#100d12ed;border-bottom:1px solid #382633;padding:15px;text-align:center;backdrop-filter:blur(12px)}
+nav a{color:#f4c1d1;text-decoration:none;margin:0 10px;font:11px Arial;letter-spacing:1px}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;background:radial-gradient(ellipse at center,#51233b 0%,#21121e 48%,#100d12 78%)}
+h1{font-size:clamp(42px,9vw,84px);margin:15px 0;color:var(--light)}
 .hero p{color:#e7c5d1;line-height:1.8}
-.counter{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:30px 0}
-.unit{background:#ffffff12;border:1px solid #ffffff25;padding:15px 20px;border-radius:12px;min-width:75px}
-.unit strong{display:block;font: bold 27px Arial;color:#ff9fbd}
+.counter{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:25px 0}
+.unit{background:#ffffff12;border:1px solid #ffffff25;padding:14px 18px;border-radius:12px;min-width:75px}
+.unit strong{display:block;font:bold 26px Arial;color:#ff9fbd}
 .unit span{font:10px Arial;letter-spacing:2px;color:#d6bdc8}
-section{padding:75px 20px;max-width:900px;margin:auto}
-h2{text-align:center;font-size:35px;color:#ffd0df;margin-bottom:12px}
-.subtitle{text-align:center;color:var(--muted);font:13px Arial;margin-bottom:40px}
-.intro{text-align:center;line-height:1.9;color:#e1cbd4;max-width:650px;margin:auto}
-.timeline{border-left:2px solid #a34d70;margin:35px 0 0 12px;padding-left:25px}
-.event{position:relative;margin:0 0 28px;background:#ffffff0b;border:1px solid #ffffff17;padding:20px;border-radius:12px}
-.event:before{content:"❤️";position:absolute;left:-38px;top:18px;font-size:16px}
-.date{font:11px Arial;letter-spacing:2px;color:#f18aaa;text-transform:uppercase}
-.event h3{margin:9px 0;font-size:21px;color:#ffe1ea}
-.event p{margin:0;color:#cbbac2;line-height:1.7;font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.stat{background:#ffffff0b;padding:25px;border:1px solid #ffffff17;border-radius:13px;text-align:center}
-.stat strong{display:block;color:#ff9fbd;font-size:32px}
-.stat span{font:11px Arial;color:#cbbac2;letter-spacing:1px}
-.award{background:#ffffff0b;padding:18px;margin:12px 0;border-radius:12px;border-left:3px solid var(--pink)}
-.award strong{color:#ffd0df}
-button{background:#e77c9f;color:#24111b;border:0;padding:12px 20px;border-radius:25px;cursor:pointer;font-weight:bold}
+section{padding:65px 20px;max-width:950px;margin:auto}
+h2{text-align:center;font-size:34px;color:var(--light);margin-bottom:10px}
+.subtitle{text-align:center;color:var(--muted);font:13px Arial;margin-bottom:35px}
+.intro{text-align:center;line-height:1.9;color:#e1cbd4;max-width:680px;margin:auto}
+.timeline{border-left:2px solid #a34d70;margin:30px 0 0 12px;padding-left:24px}
+.event{position:relative;margin:0 0 22px;background:#ffffff0b;border:1px solid #ffffff17;padding:18px;border-radius:12px}
+.event:before{content:"❤️";position:absolute;left:-37px;top:17px}
+.date{font:11px Arial;letter-spacing:2px;color:var(--pink);text-transform:uppercase}
+.event h3{margin:8px 0;font-size:20px;color:#ffe1ea}
+.event p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}
+.stat{background:#ffffff0b;padding:23px;border:1px solid #ffffff17;border-radius:13px;text-align:center}
+.stat strong{display:block;color:#ff9fbd;font-size:31px}
+.stat span{font:10px Arial;color:var(--muted);letter-spacing:1px}
+.award{background:#ffffff0b;padding:17px;margin:11px 0;border-radius:12px;border-left:3px solid var(--pink)}
+.award strong{color:var(--light)}
+button{display:inline-block;background:#e77c9f;color:#24111b;border:0;padding:12px 19px;border-radius:25px;cursor:pointer;font:bold 13px Arial}
 button:hover{background:#ffc0d4}
-textarea,input{width:100%;background:#211820;border:1px solid #694256;color:white;padding:13px;border-radius:9px;margin:8px 0;font:14px Arial}
-.memory{background:#ffffff0b;padding:18px;border-radius:12px;margin-top:15px;line-height:1.6}
-.memory img{max-width:100%;border-radius:10px;margin-top:10px}
-footer{text-align:center;padding:45px 15px;color:#bd9cab;font-size:13px}
-.small{font:12px Arial;color:#bcaab3}
-@media(max-width:500px){nav a{margin:0 5px;font-size:10px}.hero{min-height:80vh}section{padding:55px 18px}}
+button:disabled{opacity:.5;cursor:wait}
+input,textarea{width:100%;background:#211820;border:1px solid #694256;color:white;padding:13px;border-radius:9px;margin:7px 0;font:14px Arial}
+input[type=file]{padding:9px}
+.panel{background:#ffffff0b;border:1px solid #ffffff1c;border-radius:15px;padding:20px;margin:15px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row>*{flex:1}
+.status{font:13px Arial;color:#e9c7d5;line-height:1.6;min-height:20px}
+.small{font:12px Arial;color:#bcaab3;line-height:1.6}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:15px;margin-top:22px}
+.photo-card{background:#211720;border:1px solid #543047;border-radius:13px;overflow:hidden}
+.photo-card img{width:100%;height:210px;object-fit:cover;display:block;background:#30202b}
+.photo-info{padding:13px}
+.photo-info strong{color:#ffd8e5}
+.photo-info p{font:13px Arial;color:var(--muted);line-height:1.5;white-space:pre-wrap}
+.photo-info small{color:#b99aa9;font:11px Arial}
+footer{text-align:center;padding:40px 15px;color:#bd9cab;font-size:13px}
+@media(max-width:520px){
+nav a{margin:0 5px;font-size:9px}
+section{padding:48px 16px}
+.hero{min-height:75vh}
+.row{display:block}
+}
 </style>
 </head>
 <body>
@@ -51,15 +68,14 @@ footer{text-align:center;padding:45px 15px;color:#bd9cab;font-size:13px}
 <a href="#story">OUR STORY</a>
 <a href="#timeline">TIMELINE</a>
 <a href="#stats">STATS</a>
-<a href="#memories">MEMORIES</a>
+<a href="#vault">PHOTO VAULT</a>
 </nav>
 
 <header class="hero">
-<div class="heart">❤️</div>
-<p style="letter-spacing:5px;font:12px Arial">A LOVE STORY WITH A LITTLE CHAOS</p>
+<div style="font-size:42px">❤️</div>
+<p style="letter-spacing:4px;font:11px Arial">A LOVE STORY WITH A LITTLE CHAOS</p>
 <h1>Our Little Chaos</h1>
-<p><span style="font-size:24px">Christopher + Jess</span><br>
-Since July 27, 2025</p>
+<p><span style="font-size:24px">Christopher + Jess</span><br>Since July 27, 2025</p>
 <div class="counter">
 <div class="unit"><strong id="days">0</strong><span>DAYS</span></div>
 <div class="unit"><strong id="hours">0</strong><span>HOURS</span></div>
@@ -112,15 +128,35 @@ Since July 27, 2025</p>
 <div class="award">✨ <strong>Most important beginning:</strong> July 13, 2025 — Fior di Latte.</div>
 </section>
 
-<section id="memories">
-<h2>Memory Vault 📸</h2>
-<p class="subtitle">Add new memories and keep little moments alive.</p>
-<input id="memoryTitle" placeholder="Memory title">
-<textarea id="memoryNote" rows="3" placeholder="Write something about this memory..."></textarea>
-<input id="memoryPhoto" type="file" accept="image/*">
-<button onclick="saveMemory()">Save this memory ❤️</button>
-<div id="savedMemories"></div>
-<p class="small">Memories added here are saved in this browser only. Shared online storage will be added separately.</p>
+<section id="vault">
+<h2>Our Shared Photo Vault 📸</h2>
+<p class="subtitle">Upload a photo once. Both of us can see it here.</p>
+
+<div class="panel" id="authPanel">
+<h3 style="margin-top:0;color:#ffd8e5">Private couple's login</h3>
+<p class="small">Sign in with the email and password created for you in Supabase. Use the same website link on both phones.</p>
+<input id="email" type="email" autocomplete="username" placeholder="Email address">
+<input id="password" type="password" autocomplete="current-password" placeholder="Password">
+<div class="row">
+<button id="signInBtn" onclick="signIn()">Sign in</button>
+<button id="signOutBtn" style="display:none" onclick="signOut()">Sign out</button>
+</div>
+<div class="status" id="authStatus">The shared gallery connects after Supabase is configured.</div>
+</div>
+
+<div id="uploadPanel" class="panel" style="display:none">
+<h3 style="margin-top:0;color:#ffd8e5">Add a new memory</h3>
+<input id="photoTitle" maxlength="100" placeholder="Memory title (e.g. Our first date)">
+<textarea id="photoNote" rows="3" maxlength="1000" placeholder="Write something about this memory..."></textarea>
+<input id="photoFile" type="file" accept="image/jpeg,image/png,image/webp,image/gif">
+<p class="small">Choose a photo (up to 8 MB). JPG, PNG, WEBP or GIF.</p>
+<button id="uploadBtn" onclick="uploadPhoto()">Upload memory ❤️</button>
+<div class="status" id="uploadStatus"></div>
+</div>
+
+<div class="status" id="galleryStatus"></div>
+<div id="gallery" class="gallery"></div>
+<p class="small">Photos are stored in your shared Supabase project, not just in one browser. Only signed-in accounts with access to this project can view and upload them.</p>
 </section>
 
 <section>
@@ -149,17 +185,26 @@ Christopher + Jess ❤️<br>
 </footer>
 
 <script>
-const startDate = new Date(2025,6,27);
-function updateCounter(){
- const diff = Math.max(0,Date.now()-startDate.getTime());
- document.getElementById("days").textContent=Math.floor(diff/86400000);
- document.getElementById("hours").textContent=Math.floor(diff/3600000)%24;
- document.getElementById("minutes").textContent=Math.floor(diff/60000)%60;
- document.getElementById("seconds").textContent=Math.floor(diff/1000)%60;
-}
-updateCounter();setInterval(updateCounter,1000);
+const SUPABASE_URL = "https://uuldbopmfqzssphyojpz.supabase.com";
+const SUPABASE_ANON_KEY = "sb_publishable_B2lEKU9GXqpXM5gb1FFRzw_pUFSZYVC";
+</script>
 
-const events=[
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const startDate = new Date(2025,6,27);
+
+function updateCounter(){
+const d = Math.max(0,Date.now()-startDate.getTime());
+document.getElementById("days").textContent = Math.floor(d/86400000);
+document.getElementById("hours").textContent = Math.floor(d/3600000)%24;
+document.getElementById("minutes").textContent = Math.floor(d/60000)%60;
+document.getElementById("seconds").textContent = Math.floor(d/1000)%60;
+}
+updateCounter();
+setInterval(updateCounter,1000);
+
+const events = [
 ["July 13, 2025","Fior di Latte","Our first date. The beginning of everything.","🌹"],
 ["July 27, 2025","Smoke House","The day our relationship officially began.","❤️"],
 ["September 7, 2025","Gana Bar","Another chapter in our story.","🥂"],
@@ -194,38 +239,11 @@ const events=[
 ["October 24, 2026","Les Délices de Françoise — Delmas 33","Another little chapter in our story.","💕"]
 ];
 
-document.getElementById("timelineList").innerHTML=events.map(e=>
- `<article class="event"><div class="date">${e[0]}</div><h3>${e[3]} ${e[1]}</h3><p>${e[2]}</p></article>`
+document.getElementById("timelineList").innerHTML = events.map(e =>
+`<article class="event"><div class="date">${e[0]}</div><h3>${e[3]} ${e[1]}</h3><p>${e[2]}</p></article>`
 ).join("");
 
-function saveMemory(){
- const title=document.getElementById("memoryTitle").value.trim();
- const note=document.getElementById("memoryNote").value.trim();
- const file=document.getElementById("memoryPhoto").files[0];
- if(!title&&!note&&!file){alert("Add a title, note, or photo first!");return;}
- const reader=new FileReader();
- reader.onload=()=>{
-  const memories=JSON.parse(localStorage.getItem("cj_memories")||"[]");
-  memories.unshift({title,note,photo:file?reader.result:"",date:new Date().toLocaleDateString()});
-  try{localStorage.setItem("cj_memories",JSON.stringify(memories));}
-  catch(e){alert("Storage is full. Try a smaller photo.");return;}
-  showMemories();
-  document.getElementById("memoryTitle").value="";
-  document.getElementById("memoryNote").value="";
-  document.getElementById("memoryPhoto").value="";
- };
- if(file)reader.readAsDataURL(file);else reader.onload();
-}
-function showMemories(){
- const memories=JSON.parse(localStorage.getItem("cj_memories")||"[]");
- document.getElementById("savedMemories").innerHTML=memories.map(m=>
- `<div class="memory"><strong>${escapeHTML(m.title||"A little memory")}</strong><p>${escapeHTML(m.note||"")}</p><span class="small">${m.date}</span>${m.photo?`<img src="${m.photo}" alt="Memory photo">`:""}</div>`
- ).join("");
-}
-function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-showMemories();
-
-const ideas=[
+const ideas = [
 "Sunset picnic with our favorite snacks 🌅",
 "Try a restaurant we've never visited 🍽️",
 "Arcade rematch. Winner chooses dessert 🎮",
@@ -237,8 +255,178 @@ const ideas=[
 "Recreate our very first date 🌹",
 "Choose a random place and explore it 🚗"
 ];
+
 function newDate(){
- document.getElementById("dateIdea").textContent=ideas[Math.floor(Math.random()*ideas.length)];
+document.getElementById("dateIdea").textContent =
+ideas[Math.floor(Math.random()*ideas.length)];
+}
+
+let supabaseClient = null;
+
+const configured =
+SUPABASE_URL.startsWith("https://") &&
+SUPABASE_ANON_KEY !== "YOUR_SUPABASE_ANON_KEY";
+
+if(configured && window.supabase){
+supabaseClient = window.supabase.createClient(
+SUPABASE_URL,
+SUPABASE_ANON_KEY
+);
+supabaseClient.auth.onAuthStateChange((_event,session)=>{
+renderAuth(session);
+});
+supabaseClient.auth.getSession().then(({data})=>{
+renderAuth(data.session);
+});
+}else{
+document.getElementById("authStatus").textContent =
+"Setup needed: add your Supabase Project URL and anon/publishable key in index.html, then commit the changes.";
+}
+
+function escapeHTML(s){
+return String(s??"").replace(/[&<>"']/g,c=>({
+"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+}[c]));
+}
+
+async function signIn(){
+if(!supabaseClient)return;
+const email = document.getElementById("email").value.trim();
+const password = document.getElementById("password").value;
+setStatus("authStatus","Signing in...");
+const {error} = await supabaseClient.auth.signInWithPassword({
+email,password
+});
+setStatus("authStatus",error?error.message:"Signed in.");
+}
+
+async function signOut(){
+if(supabaseClient)await supabaseClient.auth.signOut();
+}
+
+function setStatus(id,msg){
+document.getElementById(id).textContent = msg;
+}
+
+async function renderAuth(session){
+const logged = !!session;
+document.getElementById("uploadPanel").style.display = logged?"block":"none";
+document.getElementById("signInBtn").style.display = logged?"none":"inline-block";
+document.getElementById("signOutBtn").style.display = logged?"inline-block":"none";
+document.getElementById("authStatus").textContent =
+logged?"Signed in as "+session.user.email:"Please sign in to view your shared photos.";
+if(logged){
+await loadGallery();
+}else{
+document.getElementById("gallery").innerHTML = "";
+setStatus("galleryStatus","");
+}
+}
+
+async function uploadPhoto(){
+if(!supabaseClient)return;
+const file = document.getElementById("photoFile").files[0];
+const title = document.getElementById("photoTitle").value.trim();
+const note = document.getElementById("photoNote").value.trim();
+
+if(!file){
+setStatus("uploadStatus","Please choose a photo first.");
+return;
+}
+if(file.size>8*1024*1024){
+setStatus("uploadStatus","That photo is over 8 MB. Please choose a smaller one.");
+return;
+}
+if(!["image/jpeg","image/png","image/webp","image/gif"].includes(file.type)){
+setStatus("uploadStatus","Please choose a JPG, PNG, WEBP or GIF image.");
+return;
+}
+
+const btn = document.getElementById("uploadBtn");
+btn.disabled = true;
+setStatus("uploadStatus","Uploading your memory...");
+
+const ext = (file.name.split(".").pop()||"jpg")
+.toLowerCase().replace(/[^a-z0-9]/g,"");
+const path = crypto.randomUUID()+"."+ext;
+
+const {data:{user}} = await supabaseClient.auth.getUser();
+if(!user){
+setStatus("uploadStatus","Please sign in again.");
+btn.disabled = false;
+return;
+}
+
+const {error:uploadError} = await supabaseClient.storage
+.from("couple-photos")
+.upload(path,file,{contentType:file.type,upsert:false});
+
+if(uploadError){
+setStatus("uploadStatus","Upload failed: "+uploadError.message);
+btn.disabled = false;
+return;
+}
+
+const {error:dbError} = await supabaseClient.from("memories").insert({
+user_id:user.id,
+title:title||"A little memory",
+note,
+photo_path:path
+});
+
+if(dbError){
+await supabaseClient.storage.from("couple-photos").remove([path]);
+setStatus("uploadStatus","Could not save memory: "+dbError.message);
+btn.disabled = false;
+return;
+}
+
+document.getElementById("photoTitle").value = "";
+document.getElementById("photoNote").value = "";
+document.getElementById("photoFile").value = "";
+setStatus("uploadStatus","Memory uploaded! ❤️");
+await loadGallery();
+btn.disabled = false;
+}
+
+async function loadGallery(){
+setStatus("galleryStatus","Loading your shared memories...");
+const {data:rows,error} = await supabaseClient
+.from("memories")
+.select("*")
+.order("created_at",{ascending:false});
+
+if(error){
+setStatus("galleryStatus","Could not load gallery: "+error.message);
+return;
+}
+
+if(!rows.length){
+setStatus("galleryStatus","No photos yet. Upload your first memory together!");
+document.getElementById("gallery").innerHTML = "";
+return;
+}
+
+const cards = await Promise.all(rows.map(async r=>{
+const {data,error} = await supabaseClient.storage
+.from("couple-photos")
+.createSignedUrl(r.photo_path,3600);
+
+if(error)return "";
+
+const date = new Date(r.created_at).toLocaleDateString();
+
+return `<article class="photo-card">
+<img loading="lazy" src="${data.signedUrl}" alt="${escapeHTML(r.title)}">
+<div class="photo-info">
+<strong>${escapeHTML(r.title)}</strong>
+<p>${escapeHTML(r.note)}</p>
+<small>Added ${date}</small>
+</div></article>`;
+}));
+
+document.getElementById("gallery").innerHTML = cards.join("");
+setStatus("galleryStatus",rows.length+" shared "+(rows.length===1?"memory":"memories"));
 }
 </script>
 </body>
