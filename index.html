@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Chaos ❤️</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#100d12;color:#f8edf2;font-family:Georgia,serif}
+:root{--pink:#f18aaa;--muted:#bcaab3}
+nav{position:sticky;top:0;background:#100d12ed;padding:16px;text-align:center;z-index:5;border-bottom:1px solid #382633}
+nav a{color:#f4c1d1;text-decoration:none;margin:0 10px;font:12px Arial;letter-spacing:1px}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;background:radial-gradient(ellipse at center,#51233b 0%,#21121e 48%,#100d12 78%)}
+.heart{font-size:42px}
+h1{font-size:clamp(42px,9vw,86px);margin:15px 0;color:#ffd8e5}
+.hero p{color:#e7c5d1;line-height:1.8}
+.counter{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:30px 0}
+.unit{background:#ffffff12;border:1px solid #ffffff25;padding:15px 20px;border-radius:12px;min-width:75px}
+.unit strong{display:block;font: bold 27px Arial;color:#ff9fbd}
+.unit span{font:10px Arial;letter-spacing:2px;color:#d6bdc8}
+section{padding:75px 20px;max-width:900px;margin:auto}
+h2{text-align:center;font-size:35px;color:#ffd0df;margin-bottom:12px}
+.subtitle{text-align:center;color:var(--muted);font:13px Arial;margin-bottom:40px}
+.intro{text-align:center;line-height:1.9;color:#e1cbd4;max-width:650px;margin:auto}
+.timeline{border-left:2px solid #a34d70;margin:35px 0 0 12px;padding-left:25px}
+.event{position:relative;margin:0 0 28px;background:#ffffff0b;border:1px solid #ffffff17;padding:20px;border-radius:12px}
+.event:before{content:"❤️";position:absolute;left:-38px;top:18px;font-size:16px}
+.date{font:11px Arial;letter-spacing:2px;color:#f18aaa;text-transform:uppercase}
+.event h3{margin:9px 0;font-size:21px;color:#ffe1ea}
+.event p{margin:0;color:#cbbac2;line-height:1.7;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.stat{background:#ffffff0b;padding:25px;border:1px solid #ffffff17;border-radius:13px;text-align:center}
+.stat strong{display:block;color:#ff9fbd;font-size:32px}
+.stat span{font:11px Arial;color:#cbbac2;letter-spacing:1px}
+.award{background:#ffffff0b;padding:18px;margin:12px 0;border-radius:12px;border-left:3px solid var(--pink)}
+.award strong{color:#ffd0df}
+button{background:#e77c9f;color:#24111b;border:0;padding:12px 20px;border-radius:25px;cursor:pointer;font-weight:bold}
+button:hover{background:#ffc0d4}
+textarea,input{width:100%;background:#211820;border:1px solid #694256;color:white;padding:13px;border-radius:9px;margin:8px 0;font:14px Arial}
+.memory{background:#ffffff0b;padding:18px;border-radius:12px;margin-top:15px;line-height:1.6}
+.memory img{max-width:100%;border-radius:10px;margin-top:10px}
+footer{text-align:center;padding:45px 15px;color:#bd9cab;font-size:13px}
+.small{font:12px Arial;color:#bcaab3}
+@media(max-width:500px){nav a{margin:0 5px;font-size:10px}.hero{min-height:80vh}section{padding:55px 18px}}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#story">OUR STORY</a>
+<a href="#timeline">TIMELINE</a>
+<a href="#stats">STATS</a>
+<a href="#memories">MEMORIES</a>
+</nav>
+
+<header class="hero">
+<div class="heart">❤️</div>
+<p style="letter-spacing:5px;font:12px Arial">A LOVE STORY WITH A LITTLE CHAOS</p>
+<h1>Our Little Chaos</h1>
+<p><span style="font-size:24px">Christopher + Jess</span><br>
+Since July 27, 2025</p>
+<div class="counter">
+<div class="unit"><strong id="days">0</strong><span>DAYS</span></div>
+<div class="unit"><strong id="hours">0</strong><span>HOURS</span></div>
+<div class="unit"><strong id="minutes">0</strong><span>MINUTES</span></div>
+<div class="unit"><strong id="seconds">0</strong><span>SECONDS</span></div>
+</div>
+<p>Two people. A thousand memories. And a story still being written.</p>
+<a href="#story"><button>Explore our story ↓</button></a>
+</header>
+
+<section id="story">
+<h2>How it all started</h2>
+<p class="subtitle">It was never just about the dates.</p>
+<div class="intro">
+<p>July 13, 2025. Fior di Latte. Our first date.</p>
+<p>Then came July 27, 2025, at Smoke House — the day our relationship officially began.</p>
+<p>Since then, there have been restaurants, picnics, birthdays, adventures, difficult days, unexpected surprises, and countless little moments.</p>
+<p>Not every chapter was perfect. But every chapter became part of our story.</p>
+<p><strong>Welcome to our little chaos. ❤️</strong></p>
+</div>
+</section>
+
+<section id="timeline">
+<h2>Our Timeline</h2>
+<p class="subtitle">Every date has a story. Every memory has a place.</p>
+<div class="timeline" id="timelineList"></div>
+</section>
+
+<section id="stats">
+<h2>Our Little Statistics</h2>
+<p class="subtitle">Some serious numbers. Some questionable achievements.</p>
+<div class="grid">
+<div class="stat"><strong>1</strong><span>LOVE STORY</span></div>
+<div class="stat"><strong>1</strong><span>PROPOSAL</span></div>
+<div class="stat"><strong>1</strong><span>FIRST DATE</span></div>
+<div class="stat"><strong>∞</strong><span>INSIDE JOKES</span></div>
+<div class="stat"><strong>1</strong><span>DATE-FREE MONTH</span></div>
+<div class="stat"><strong>2</strong><span>MAIN CHARACTERS</span></div>
+</div>
+</section>
+
+<section>
+<h2>Relationship Awards 🏆</h2>
+<p class="subtitle">The official and very important awards committee has decided...</p>
+<div class="award">💍 <strong>Most life-changing moment:</strong> December 28, 2025 — Picnic & Proposal.</div>
+<div class="award">❤️ <strong>Best support moment:</strong> April 19, 2026 — Jess was there when I was sick.</div>
+<div class="award">🎂 <strong>Best birthday memory:</strong> May 5, 2026 — The pool party, gifts, and cake.</div>
+<div class="award">🌯 <strong>Best food plot twist:</strong> August 28, 2026 — Our first burrito and ice cream.</div>
+<div class="award">😂 <strong>Most suspicious month:</strong> June 2026 — No dates recorded. We need an explanation.</div>
+<div class="award">✨ <strong>Most important beginning:</strong> July 13, 2025 — Fior di Latte.</div>
+</section>
+
+<section id="memories">
+<h2>Memory Vault 📸</h2>
+<p class="subtitle">Add new memories and keep little moments alive.</p>
+<input id="memoryTitle" placeholder="Memory title">
+<textarea id="memoryNote" rows="3" placeholder="Write something about this memory..."></textarea>
+<input id="memoryPhoto" type="file" accept="image/*">
+<button onclick="saveMemory()">Save this memory ❤️</button>
+<div id="savedMemories"></div>
+<p class="small">Memories added here are saved in this browser only. Shared online storage will be added separately.</p>
+</section>
+
+<section>
+<h2>A little surprise for Jess 💌</h2>
+<p class="subtitle">Some words from me to you.</p>
+<div class="intro">
+<p>Thank you for every date, every laugh, every difficult day you stayed through, every birthday memory, every random food adventure, and every little moment that became part of our story.</p>
+<p>I don't know what the next chapters will look like, but I know I want to keep making them with you.</p>
+<p><strong>Love, Christopher ❤️</strong></p>
+</div>
+</section>
+
+<section>
+<h2>What's our next adventure?</h2>
+<p class="subtitle">Because staying home forever is not the plan.</p>
+<div class="intro">
+<p id="dateIdea">Click below and let fate choose our next date.</p>
+<button onclick="newDate()">Choose our next date ✨</button>
+</div>
+</section>
+
+<footer>
+Made with love, memories, and a little chaos.<br><br>
+Christopher + Jess ❤️<br>
+<small>Our story. Our memories. Our little world.</small>
+</footer>
+
+<script>
+const startDate = new Date(2025,6,27);
+function updateCounter(){
+ const diff = Math.max(0,Date.now()-startDate.getTime());
+ document.getElementById("days").textContent=Math.floor(diff/86400000);
+ document.getElementById("hours").textContent=Math.floor(diff/3600000)%24;
+ document.getElementById("minutes").textContent=Math.floor(diff/60000)%60;
+ document.getElementById("seconds").textContent=Math.floor(diff/1000)%60;
+}
+updateCounter();setInterval(updateCounter,1000);
+
+const events=[
+["July 13, 2025","Fior di Latte","Our first date. The beginning of everything.","🌹"],
+["July 27, 2025","Smoke House","The day our relationship officially began.","❤️"],
+["September 7, 2025","Gana Bar","Another chapter in our story.","🥂"],
+["October 26, 2025","VLOUNGE","A little night out together.","✨"],
+["November 25, 2025","EPI Dor","Another memory added to the collection.","🍽️"],
+["December 22, 2025","Point Chaud","A December date together.","❤️"],
+["December 24, 2025","Club / Street","Christmas Eve adventures.","🎄"],
+["December 28, 2025","Picnic & Proposal","A picnic and a moment that changed everything.","💍"],
+["December 31, 2025","Church","Ending the year together.","🙏"],
+["January 1, 2026","Seafood","Starting the new year with seafood.","🦐"],
+["January 25, 2026","Tattoo Jess","A tattoo day for Jess.","🖋️"],
+["January 30, 2026","Jess's Birthday — Kay 83","Celebrating Jess at a restaurant.","🎂"],
+["February 1, 2026","Carnival","Carnival together!","🎭"],
+["February 14, 2026","Valentine's Day","A day for love.","❤️"],
+["February 26, 2026","Doctor Appointment","Taking care of Jess's eyes.","👓"],
+["March 12, 2026","Marassa","Another date together.","🍽️"],
+["March 29, 2026","Fun Zone Arcade","Arcade date!","🎮"],
+["April 19, 2026","Airbnb — A difficult day","I was sick, and Jess was there for me. It was also my mom's birthday. Jess brought snacks and juice.","❤️"],
+["May 3, 2026","Empreinte du Chef & Smoke House","Celebrating my birthday with a party.","🎉"],
+["May 5, 2026","My Birthday — Pool Party","A pool party with family and friends. Jess brought gifts and bought me a cake. It was my first time receiving something for my birthday.","🎂"],
+["May 17, 2026","Pool Party","A day by the pool with family and friends.","🏊"],
+["May 28, 2026","Picnic with Friends","Good company and a picnic.","🧺"],
+["June 2026","A Quiet Month","No dates recorded. A little break in the chaos.","😅"],
+["July 27, 2026","Meeting Jess's Father","A special milestone.","🤝"],
+["August 6, 2026","Play & Sip","A fun date together.","🥂"],
+["August 9, 2026","Pool","Another pool day.","🏊"],
+["August 28, 2026","First Burrito & Ice Cream","Our first burrito, followed by ice cream at Fior di Latte.","🌯"],
+["August 30, 2026","Rose's Mannequinat Show","We went to support Rose at her show.","🌟"],
+["September 17, 2026","Point Chaud Delmas 56","Pizza 4 Chemin.","🍕"],
+["September 30, 2026","Airbnb Day","A day together at an Airbnb.","❤️"],
+["October 6, 2026","Point Chaud","Another date together.","🍽️"],
+["October 24, 2026","Les Délices de Françoise — Delmas 33","Another little chapter in our story.","💕"]
+];
+
+document.getElementById("timelineList").innerHTML=events.map(e=>
+ `<article class="event"><div class="date">${e[0]}</div><h3>${e[3]} ${e[1]}</h3><p>${e[2]}</p></article>`
+).join("");
+
+function saveMemory(){
+ const title=document.getElementById("memoryTitle").value.trim();
+ const note=document.getElementById("memoryNote").value.trim();
+ const file=document.getElementById("memoryPhoto").files[0];
+ if(!title&&!note&&!file){alert("Add a title, note, or photo first!");return;}
+ const reader=new FileReader();
+ reader.onload=()=>{
+  const memories=JSON.parse(localStorage.getItem("cj_memories")||"[]");
+  memories.unshift({title,note,photo:file?reader.result:"",date:new Date().toLocaleDateString()});
+  try{localStorage.setItem("cj_memories",JSON.stringify(memories));}
+  catch(e){alert("Storage is full. Try a smaller photo.");return;}
+  showMemories();
+  document.getElementById("memoryTitle").value="";
+  document.getElementById("memoryNote").value="";
+  document.getElementById("memoryPhoto").value="";
+ };
+ if(file)reader.readAsDataURL(file);else reader.onload();
+}
+function showMemories(){
+ const memories=JSON.parse(localStorage.getItem("cj_memories")||"[]");
+ document.getElementById("savedMemories").innerHTML=memories.map(m=>
+ `<div class="memory"><strong>${escapeHTML(m.title||"A little memory")}</strong><p>${escapeHTML(m.note||"")}</p><span class="small">${m.date}</span>${m.photo?`<img src="${m.photo}" alt="Memory photo">`:""}</div>`
+ ).join("");
+}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+showMemories();
+
+const ideas=[
+"Sunset picnic with our favorite snacks 🌅",
+"Try a restaurant we've never visited 🍽️",
+"Arcade rematch. Winner chooses dessert 🎮",
+"Beach day followed by ice cream 🏖️",
+"Cooking competition at home 👩‍🍳",
+"Movie night with snacks and no phones 🎬",
+"Breakfast date somewhere new 🥐",
+"Take couple pictures together 📸",
+"Recreate our very first date 🌹",
+"Choose a random place and explore it 🚗"
+];
+function newDate(){
+ document.getElementById("dateIdea").textContent=ideas[Math.floor(Math.random()*ideas.length)];
+}
+</script>
+</body>
+</html>
